@@ -4,14 +4,14 @@
     "href": "procedure.html",
     "title": "webCAT",
     "section": "",
-    "text": "This procedure shows you how to use webCAT using either your own item bank, or one of the two item banks that are offered as examples. These include:\n\na 36 maximum-performance item bank named TCAT, for Dutch-English Vocabulary test with dichotomous items calibrated using a two-parameter logistic model\na 19 typical-performance item bank of the PROMIS Pediatric Psychological Stress Experiences (PPSE) questionnaire (self-report; 8-17yrs old; see Bevans et al., 2018), with 19 polytomous items, calibrated using a graded response model.\n\n\n\n\n\n\n\nNoteNote\n\n\n\nThroughout this tutorial, a callout banner like this one will be used to guide you through the steps of using one of the TCAT or the PPSE item banks.\n\n\nTo continue the tutorial using your own item bank, provide an item bank name of your choice (without spaces) and enter the access token you generated.\n\n  \n     \n    \n    \n    \n    Test Name*\n  \n    \n    \n    \n    \n      \n      Access Token*\n    \n    \n  \n  * Required field.\n  \n\n\n\n\n\n\nNote\n\n\n\nFor the TCAT: Enter TCAT as the test name and Tok1234 as the access token.\nFor the PPSE: Enter PPSE as the test name and Tok1234 as the access token."
+    "text": "This procedure shows you how to use webCAT using either your own item bank, or one of the two item banks that are offered as examples. These include:\n\na 36 maximum-performance item bank referred to as the TCAT, of an English (L2) vocabulary test for Dutch adolescents (see Booij et al., 2024), consisting of 36 dichotomous items calibrated using a two-parameter logistic model.\na 19 typical-performance item bank of the PROMIS Pediatric Psychological Stress Experiences (PPSE) questionnaire (self-report; 8-17yrs old; see Bevans et al., 2018), with 19 polytomous items, calibrated using a graded response model.\n\n\n\n\n\n\n\nNoteNote\n\n\n\nThroughout this tutorial, a callout banner like this one will be used to guide you through the steps of using one of the TCAT or the PPSE item banks.\n\n\nTo continue the tutorial using your own item bank, provide an item bank name of your choice (without spaces) and enter the access token you generated.\n\n  \n     \n    \n    \n    \n    Test Name*\n  \n    \n    \n    \n    \n      \n      Access Token*\n    \n    \n  \n  * Required field.\n  \n\n\n\n\n\n\nNote\n\n\n\nFor the TCAT: Enter TCAT as the test name and Tok1234 as the access token.\nFor the PPSE: Enter PPSE as the test name and Tok1234 as the access token."
   },
   {
     "objectID": "procedure.html#sec-tutorial",
     "href": "procedure.html#sec-tutorial",
     "title": "webCAT",
     "section": "",
-    "text": "This procedure shows you how to use webCAT using either your own item bank, or one of the two item banks that are offered as examples. These include:\n\na 36 maximum-performance item bank named TCAT, for Dutch-English Vocabulary test with dichotomous items calibrated using a two-parameter logistic model\na 19 typical-performance item bank of the PROMIS Pediatric Psychological Stress Experiences (PPSE) questionnaire (self-report; 8-17yrs old; see Bevans et al., 2018), with 19 polytomous items, calibrated using a graded response model.\n\n\n\n\n\n\n\nNoteNote\n\n\n\nThroughout this tutorial, a callout banner like this one will be used to guide you through the steps of using one of the TCAT or the PPSE item banks.\n\n\nTo continue the tutorial using your own item bank, provide an item bank name of your choice (without spaces) and enter the access token you generated.\n\n  \n     \n    \n    \n    \n    Test Name*\n  \n    \n    \n    \n    \n      \n      Access Token*\n    \n    \n  \n  * Required field.\n  \n\n\n\n\n\n\nNote\n\n\n\nFor the TCAT: Enter TCAT as the test name and Tok1234 as the access token.\nFor the PPSE: Enter PPSE as the test name and Tok1234 as the access token."
+    "text": "This procedure shows you how to use webCAT using either your own item bank, or one of the two item banks that are offered as examples. These include:\n\na 36 maximum-performance item bank referred to as the TCAT, of an English (L2) vocabulary test for Dutch adolescents (see Booij et al., 2024), consisting of 36 dichotomous items calibrated using a two-parameter logistic model.\na 19 typical-performance item bank of the PROMIS Pediatric Psychological Stress Experiences (PPSE) questionnaire (self-report; 8-17yrs old; see Bevans et al., 2018), with 19 polytomous items, calibrated using a graded response model.\n\n\n\n\n\n\n\nNoteNote\n\n\n\nThroughout this tutorial, a callout banner like this one will be used to guide you through the steps of using one of the TCAT or the PPSE item banks.\n\n\nTo continue the tutorial using your own item bank, provide an item bank name of your choice (without spaces) and enter the access token you generated.\n\n  \n     \n    \n    \n    \n    Test Name*\n  \n    \n    \n    \n    \n      \n      Access Token*\n    \n    \n  \n  * Required field.\n  \n\n\n\n\n\n\nNote\n\n\n\nFor the TCAT: Enter TCAT as the test name and Tok1234 as the access token.\nFor the PPSE: Enter PPSE as the test name and Tok1234 as the access token."
   },
   {
     "objectID": "procedure.html#step-0-complete-the-item-bank-information-file",
@@ -53,7 +53,7 @@
     "href": "index.html",
     "title": "Home",
     "section": "",
-    "text": "The webCAT application brings Computerized Adaptive Testing (CAT) and Multi-Stage Testing (MST) to your Qualtrics tests, surveys, and questionnaires.\nIn CAT, each test adapts to the respondent in real time. Participants see only the items that are most relevant to them, making the experience shorter, more engaging, and more precise.\n\nwebCAT can implement\n\nboth fixed-length CAT and variable-length CAT based on the estimated item parameters from an IRT model.\nMST based either the estimated item parameters from an IRT model, the raw items scores of the respondents in a norm sample, or the p-values reported in the literature (Approximate MST).\n\nDetailed instructions are provided under the Procedure tab.\n\n\nThe access token\n\nIf you would like to use your own data, you must first generate an access token by clicking the “Generate Token” button below.\nIf you would like to use one of the example datasets or have previously generated a token, you can proceed directly to the Procedure tab.\n\n\n\n\n\n  \n  \n     \n    Generate Token\n    \n    \n    \n    \n      The Generated Token Is:\n   \n    \n    \n  \n\n\n  After the token is generated, enter your email address and click Send to receive the generated token by email.\n  \n  \n      \n      \n         \n\n  \n  \n  \n\n\n\n  \n    Get Started →\n  \n\n\n\n\n\n Back to top"
+    "text": "The webCAT application brings Computerized Adaptive Testing (CAT) to your Qualtrics tests, surveys, and questionnaires.\nIn CAT, each test adapts to the respondent in real time. Participants see only the items that are most relevant to them, making the experience shorter, more engaging, and more precise. WebCAT can implement both fixed-length CAT and variable-length CAT based on the estimated item parameters from an IRT model.\nDetailed instructions are provided under the Procedure tab.\n\n\nThe access token\n\nIf you would like to use your own data, you must first generate an access token by clicking the “Generate Token” button below.\nIf you would like to use one of the example datasets or have previously generated a token, you can proceed directly to the Procedure tab.\n\n\n\n\n\n  \n  \n     \n    Generate Token\n    \n    \n    \n    \n      The Generated Token Is:\n   \n    \n    \n  \n\n\n  After the token is generated, enter your email address and click Send to receive the generated token by email.\n  \n  \n      \n      \n         \n\n  \n  \n  \n\n\n\n  \n    Get Started →\n  \n\n\n\n\n\n Back to top"
   },
   {
     "objectID": "step0.html",
@@ -67,7 +67,7 @@
     "href": "step4.html",
     "title": "webCAT",
     "section": "",
-    "text": "After data collection, you can access the data through your Qualtrics account, as with any other Qualtrics survey. However, one last step adds the score and its standard error to the results table.\nGo to the Data & Analysis tab.\n\nClick Column chooser → Embedded data, and select the Score_&lt;Name&gt; and SE_Score_&lt;Name&gt; fields so they appear as columns in the table.\n\nThe two values then appear alongside the other answers, as in the example response below.\n\n\nWith this Qualtrics setup, the responses to each administered item are not stored in Qualtrics. Researchers who need these responses can download them as a separate CSV file using the form below:\nEnter the Test Name and the Access Token to download the responses. Optionally, you can limit the results to a date range.\n\n\n  \n  \n   \n    \n    \n    Test Name*\n    \n  \n  \n  \n    \n    \n    Access Token*\n    \n  \n \n   \n  \n  Download Responses\n  \n  \n  \n\n  \n  \n    \n    From Date\n    \n    \n  \n  \n  \n    \n    To Date\n    \n    \n  \n      \n  \n\n\n\n\n\n\n\nNote\n\n\n\nFor the TCAT: Enter TCAT as the test name and Tok1234 as the access token.\nFor the PPSE: Enter PPSE as the test name and Tok1234 as the access token.\n\n\n\n\n\n Back to top"
+    "text": "After data collection, you can access the data through your Qualtrics account, as with any other Qualtrics survey. However, one last step adds the score and its standard error to the results table.\nGo to the Data & Analysis tab.\n\nClick Column chooser → Embedded data, and select the Score_&lt;Name&gt; and SE_Score_&lt;Name&gt; fields so they appear as columns in the table.\n\nThe two values then appear alongside the other answers, as in the example response below.\n\n\n\n\n\n Back to top"
   },
   {
     "objectID": "step1.html",
@@ -95,14 +95,14 @@
     "href": "ref.html",
     "title": "webCAT",
     "section": "",
-    "text": "If you use this application in your research, please cite:\n\n\n\n\n\n\nNote\n\n\n\nPsychogyiopoulos, A., Smits, N., Booij, G. J., & van der Ark, L. A. (2026). Implementing computerized adaptive testing in Qualtrics: Why, how, and an online tutorial for researchers [Manuscript submitted for publication].\n\n\n\n\nBibTeX\n\n@unpublished{Psychogyiopoulos_etal_2026_Qualtrics,\n  author   = {Psychogyiopoulos, Anastasios and Smits, Niels and Booij, Goan J. and {van der Ark}, L. Andries},\n  date     = {2026},\n  title    = {Implementing Computerized Adaptive Testing in {Qualtrics}},\n  subtitle = {Why, How, and an Online Tutorial for Researchers},\n  pubstate = {submitted},\n  note     = {Manuscript submitted for publication}\n}"
+    "text": "If you use this application in your research, please cite:\n\n\n\n\n\n\nNote\n\n\n\nPsychogyiopoulos, A., Smits, N., Booij, G. J., & van der Ark, L. A. (2026). Computerized Adaptive Testing in Qualtrics: An Online Tutorial for Researchers [Manuscript submitted for publication].\n\n\n\n\nBibTeX\n\n@unpublished{Psychogyiopoulos_etal_2026_Qualtrics,\n  author   = {Psychogyiopoulos, Anastasios and Smits, Niels and Booij, Goan J. and {van der Ark}, L. Andries},\n  date     = {2026},\n  title    = {Computerized Adaptive Testing in {Qualtrics}},\n  subtitle = {An Online Tutorial for Researchers},\n  pubstate = {submitted},\n  note     = {Manuscript submitted for publication}\n}"
   },
   {
     "objectID": "ref.html#how-to-cite",
     "href": "ref.html#how-to-cite",
     "title": "webCAT",
     "section": "",
-    "text": "If you use this application in your research, please cite:\n\n\n\n\n\n\nNote\n\n\n\nPsychogyiopoulos, A., Smits, N., Booij, G. J., & van der Ark, L. A. (2026). Implementing computerized adaptive testing in Qualtrics: Why, how, and an online tutorial for researchers [Manuscript submitted for publication].\n\n\n\n\nBibTeX\n\n@unpublished{Psychogyiopoulos_etal_2026_Qualtrics,\n  author   = {Psychogyiopoulos, Anastasios and Smits, Niels and Booij, Goan J. and {van der Ark}, L. Andries},\n  date     = {2026},\n  title    = {Implementing Computerized Adaptive Testing in {Qualtrics}},\n  subtitle = {Why, How, and an Online Tutorial for Researchers},\n  pubstate = {submitted},\n  note     = {Manuscript submitted for publication}\n}"
+    "text": "If you use this application in your research, please cite:\n\n\n\n\n\n\nNote\n\n\n\nPsychogyiopoulos, A., Smits, N., Booij, G. J., & van der Ark, L. A. (2026). Computerized Adaptive Testing in Qualtrics: An Online Tutorial for Researchers [Manuscript submitted for publication].\n\n\n\n\nBibTeX\n\n@unpublished{Psychogyiopoulos_etal_2026_Qualtrics,\n  author   = {Psychogyiopoulos, Anastasios and Smits, Niels and Booij, Goan J. and {van der Ark}, L. Andries},\n  date     = {2026},\n  title    = {Computerized Adaptive Testing in {Qualtrics}},\n  subtitle = {An Online Tutorial for Researchers},\n  pubstate = {submitted},\n  note     = {Manuscript submitted for publication}\n}"
   },
   {
     "objectID": "ref.html#acknowledgements",
@@ -116,6 +116,41 @@
     "href": "ref.html#bibliography",
     "title": "webCAT",
     "section": "Bibliography",
-    "text": "Bibliography\n\n\nChalmers, R. Philip. 2012. “mirt: A Multidimensional Item Response Theory Package for the R Environment.” Journal of Statistical Software 48 (6): 1–29. https://doi.org/10.18637/jss.v048.i06.\n\n\nChalmers, R. Philip. 2016. “Generating Adaptive and Non-Adaptive Test Interfaces for Multidimensional Item Response Theory Applications.” Journal of Statistical Software 71 (5): 1–38. https://doi.org/10.18637/jss.v071.i05.\n\n\nPsychogyiopoulos, Anastasios, Niels Smits, Goan J. Booij, and L. Andries van der Ark. 2026. “Implementing Computerized Adaptive Testing in Qualtrics: Why, How, and an Online Tutorial for Researchers.” Unpublished manuscript. Submitted."
+    "text": "Bibliography\n\n\nChalmers, R. Philip. 2012. “mirt: A Multidimensional Item Response Theory Package for the R Environment.” Journal of Statistical Software 48 (6): 1–29. https://doi.org/10.18637/jss.v048.i06.\n\n\nChalmers, R. Philip. 2016. “Generating Adaptive and Non-Adaptive Test Interfaces for Multidimensional Item Response Theory Applications.” Journal of Statistical Software 71 (5): 1–38. https://doi.org/10.18637/jss.v071.i05.\n\n\nPsychogyiopoulos, Anastasios, Niels Smits, Goan J. Booij, and L. Andries van der Ark. 2026. “Computerized Adaptive Testing in Qualtrics: An Online Tutorial for Researchers.” Unpublished manuscript. Submitted."
+  },
+  {
+    "objectID": "results.html",
+    "href": "results.html",
+    "title": "webCAT",
+    "section": "",
+    "text": "After data collection, you can access the data through your Qualtrics account, as with any other Qualtrics survey. However, one last step adds the score and its standard error to the results table.\nGo to the Data & Analysis tab.\n\nClick Column chooser → Embedded data, and select the Score_&lt;Name&gt; and SE_Score_&lt;Name&gt; fields so they appear as columns in the table.\n\nThe two values then appear alongside the other answers, as in the example response below.\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "info.html",
+    "href": "info.html",
+    "title": "webCAT",
+    "section": "",
+    "text": "For any questions, suggestions or concerns, please email us at a.psychogyiopoulos [at] uva.nl."
+  },
+  {
+    "objectID": "info.html#how-to-cite",
+    "href": "info.html#how-to-cite",
+    "title": "webCAT",
+    "section": "How to cite",
+    "text": "How to cite\nIf you use this application in your research, please cite:\n\n\n\n\n\n\nNote\n\n\n\nPsychogyiopoulos, A., Smits, N., Booij, G. J., & van der Ark, L. A. (2026). Computerized Adaptive Testing in Qualtrics: An Online Tutorial for Researchers [Manuscript submitted for publication].\n\n\n\n\nBibTeX\n\n@unpublished{Psychogyiopoulos_etal_2026_Qualtrics,\n  author   = {Psychogyiopoulos, Anastasios and Smits, Niels and Booij, Goan J. and {van der Ark}, L. Andries},\n  date     = {2026},\n  title    = {Computerized Adaptive Testing in {Qualtrics}},\n  subtitle = {An Online Tutorial for Researchers},\n  pubstate = {submitted},\n  note     = {Manuscript submitted for publication}\n}"
+  },
+  {
+    "objectID": "info.html#acknowledgements",
+    "href": "info.html#acknowledgements",
+    "title": "webCAT",
+    "section": "Acknowledgements",
+    "text": "Acknowledgements\nThis application is built on the R packages mirt (Chalmers 2012) and mirtCAT (Chalmers 2016), which provide the item response theory estimation and adaptive testing engine behind it. We thank their author for making them openly available."
+  },
+  {
+    "objectID": "info.html#bibliography",
+    "href": "info.html#bibliography",
+    "title": "webCAT",
+    "section": "Bibliography",
+    "text": "Bibliography\n\n\nBooij, Goan J., B. R. J. Jansen, B. G. M. Schreurs, L. Andries van der Ark, and M. H. Nguyen. 2024. “The Joint Relation of Digital Information Literacy, Academic Abilities, and Screen Time. Preregistration.” OSF Registries, July 19. https://doi.org/10.17605/OSF.IO/HQDG6.\n\n\nChalmers, R. Philip. 2012. “mirt: A Multidimensional Item Response Theory Package for the R Environment.” Journal of Statistical Software 48 (6): 1–29. https://doi.org/10.18637/jss.v048.i06.\n\n\nChalmers, R. Philip. 2016. “Generating Adaptive and Non-Adaptive Test Interfaces for Multidimensional Item Response Theory Applications.” Journal of Statistical Software 71 (5): 1–38. https://doi.org/10.18637/jss.v071.i05.\n\n\nPsychogyiopoulos, Anastasios, Niels Smits, Goan J. Booij, and L. Andries van der Ark. 2026. “Computerized Adaptive Testing in Qualtrics: An Online Tutorial for Researchers.” Unpublished manuscript. Submitted."
   }
 ]
