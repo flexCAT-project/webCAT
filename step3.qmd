@@ -156,11 +156,11 @@ Qualtrics.SurveyEngine.addOnload(function() {
         var varName = "choice" + (i + 1);
         Qualtrics.SurveyEngine.setEmbeddedData(varName, arr[i]);
     }
+    that.clickNextButton();    
   })
   .catch(err => console.error("API error:", err));
     this.hideNextButton();
     var that = this;
-    (function(){that.clickNextButton();}).delay(4);
 });
 ```
 
@@ -268,6 +268,7 @@ Qualtrics.SurveyEngine.addOnload(function()
         Qualtrics.SurveyEngine.setEmbeddedData("SE_Score_" + catName, data["SE_Score_" + catName]);
     Qualtrics.SurveyEngine.setEmbeddedData("Score_" + catName, data["Score_" + catName]); 
     Qualtrics.SurveyEngine.setEmbeddedData("pat", data.pat);
+    	Qualtrics.SurveyEngine.setEmbeddedData("Responses", JSON.stringify(data.pat));
     Qualtrics.SurveyEngine.setEmbeddedData("J", data.pat.length);
     Qualtrics.SurveyEngine.setEmbeddedData("adm_items", data.iter);
     Qualtrics.SurveyEngine.setEmbeddedData("stop", data.stop); //v0.2
@@ -276,12 +277,12 @@ Qualtrics.SurveyEngine.addOnload(function()
         var varName = "choice" + (i + 1);
         Qualtrics.SurveyEngine.setEmbeddedData(varName, arr[i]);
     }
+    that.clickNextButton();    
   })
   .catch(err => console.error("API error:", err));
 
     this.hideNextButton();
     var that = this;
-    (function(){that.clickNextButton();}).delay(1);
 
 });
 ```
