@@ -5,6 +5,8 @@ nocite: |
   @Psychogyiopoulos_etal_2026_Qualtrics, @Chalmers_2012_mirt, @Chalmers_2016_mirtCAT, @Booij_etal_2026_prereg
 ---
 
+For any questions, suggestions or concerns, please email us at a.psychogyiopoulos \[at\] uva.nl.
+
 ## How to cite
 
 If you use this application in your research, please cite:

@@ -19,9 +19,9 @@ website:
         text: Home
       - href: procedure.qmd
         text: Procedure
-      - href: step4.qmd
+      - href: results.qmd
         text: Results
-      - href: ref.qmd
+      - href: info.qmd
         text: Info
     tools:
       - icon: github
