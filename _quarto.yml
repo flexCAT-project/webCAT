@@ -6,7 +6,8 @@ website:
   title: "webCAT"
   favicon: images/favicon.png
   back-to-top-navigation: true
-  page-footer: "Copyright 2026"
+  page-footer:
+    center: "[Privacy & Security](security.qmd) | Copyright 2026"
   announcement:
     icon: info-circle
     dismissable: false
@@ -14,6 +15,9 @@ website:
     position: below-navbar
     content: "**Beta version.** If you encounter errors, please [open an issue on GitHub](https://github.com/flexcat-project/webCAT/issues)."
   navbar:
+    right: 
+      - href: security.qmd
+        text: Privacy & Security
     left:
       - href: index.qmd
         text: Home

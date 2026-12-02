@@ -4,9 +4,9 @@ title: "Home"
 
 The **webCAT** application brings Computerized Adaptive Testing (CAT) to your [**Qualtrics**](https://www.qualtrics.com/) tests, surveys, and questionnaires.
 
-In CAT, each test adapts to the respondent in real time. Participants see only the items that are most relevant to them, making the experience shorter, more engaging, and more precise. **WebCAT** can implement both *fixed-length* CAT and *variable-length* CAT based on the estimated item parameters from an IRT model.
+In CAT, each test adapts to the respondent in real time. Participants see only the items that are most relevant to them, making the experience shorter, more engaging, and more precise. **WebCAT** can implement both *fixed-length* CAT and *variable-length* CAT based on the estimated item parameters from an IRT model. **WebCAT** does not store your respondents' answers or scores. See [Privacy & Security](security.qmd) for details.
 
-Detailed instructions are provided under the *Procedure* tab.
+The full online tutorial is provided under the *Procedure* tab.
 
 ------------------------------------------------------------------------
 
