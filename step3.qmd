@@ -146,7 +146,7 @@ Qualtrics.SurveyEngine.addOnload(function() {
   })
   .then(response => response.json())
   .then(data => {
-    console.log("API returned:", data); // Debug
+    //console.log("API returned:", data); // Debug
     // Store the API result in Embedded Data
     Qualtrics.SurveyEngine.setEmbeddedData("next_q", data.next_q);
     Qualtrics.SurveyEngine.setEmbeddedData("item_num", data.item_num);
@@ -259,7 +259,7 @@ Qualtrics.SurveyEngine.addOnload(function()
   })
   .then(res => res.json())
   .then(data => {
-    console.log("API returned:", data); 
+    //console.log("API returned:", data); 
     // Store the API result in Embedded Data
     Qualtrics.SurveyEngine.setEmbeddedData("iter", data.iter);
     Qualtrics.SurveyEngine.setEmbeddedData("next_q", data.item);
@@ -271,9 +271,10 @@ Qualtrics.SurveyEngine.addOnload(function()
     Qualtrics.SurveyEngine.setEmbeddedData("J", data.pat.length);
     Qualtrics.SurveyEngine.setEmbeddedData("stop", data.stop); //v0.2
     var arr = data.choices;
-    for (var i = 0; i < arr.length; i++) {
-        var varName = "choice" + (i + 1);
-        Qualtrics.SurveyEngine.setEmbeddedData(varName, arr[i]);
+    if (Array.isArray(data.choices)) {     // the last call has no choices
+      for (var i = 0; i < data.choices.length; i++) {
+        Qualtrics.SurveyEngine.setEmbeddedData("choice" + (i + 1), data.choices[i]);
+      }
     }
     that.clickNextButton();    
   })
