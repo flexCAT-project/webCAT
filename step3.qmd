@@ -401,7 +401,7 @@ Write the test name directly after the underscore, with no space, and match its 
 
 Insert a third embedded data field named 'Responses' as shown below.
 
-## ![](images2/nn2_5.png)
+![](images2/nn2_5.png)
 
 Now move this block to the top of the survey flow: click **Move** and drag it into place.
 
