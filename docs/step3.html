@@ -344,12 +344,12 @@ window.Quarto = {
 <span class="menu-text">Procedure</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./step4.html"> 
+    <a class="nav-link" href="./results.html"> 
 <span class="menu-text">Results</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./ref.html"> 
-<span class="menu-text">Reference</span></a>
+    <a class="nav-link" href="./info.html"> 
+<span class="menu-text">Info</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -393,7 +393,10 @@ window.Quarto = {
   <li><a href="#step-3.5-question-block" id="toc-step-3.5-question-block" class="nav-link" data-scroll-target="#step-3.5-question-block">Step 3.5 Question Block</a></li>
   <li><a href="#step-3.6---main-cat-block" id="toc-step-3.6---main-cat-block" class="nav-link" data-scroll-target="#step-3.6---main-cat-block">Step 3.6 - Main CAT Block</a></li>
   <li><a href="#step-3.7---survey-flow-setup" id="toc-step-3.7---survey-flow-setup" class="nav-link" data-scroll-target="#step-3.7---survey-flow-setup">Step 3.7 - Survey Flow Setup</a></li>
+  <li><a href="#section" id="toc-section" class="nav-link" data-scroll-target="#section"><img src="images2/nn2_5.png" class="img-fluid"></a>
+  <ul class="collapse">
   <li><a href="#step-3.8---publish-the-testsurvey" id="toc-step-3.8---publish-the-testsurvey" class="nav-link" data-scroll-target="#step-3.8---publish-the-testsurvey">Step 3.8 - Publish the Test/Survey</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -546,20 +549,19 @@ Note
 <span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>  <span class="op">.</span><span class="fu">then</span>(data <span class="kw">=&gt;</span> {</span>
 <span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a>    <span class="bu">console</span><span class="op">.</span><span class="fu">log</span>(<span class="st">"API returned:"</span><span class="op">,</span> data)<span class="op">;</span> <span class="co">// Debug</span></span>
 <span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a>    <span class="co">// Store the API result in Embedded Data</span></span>
-<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a>    Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(<span class="st">"stop_crit"</span><span class="op">,</span> data<span class="op">.</span><span class="at">stop_crit</span>)<span class="op">;</span></span>
-<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a>    Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(<span class="st">"next_q"</span><span class="op">,</span> data<span class="op">.</span><span class="at">next_q</span>)<span class="op">;</span></span>
-<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a>    Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(<span class="st">"item_num"</span><span class="op">,</span> data<span class="op">.</span><span class="at">item_num</span>)<span class="op">;</span></span>
-<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a>    <span class="kw">var</span> arr <span class="op">=</span> data<span class="op">.</span><span class="at">choices</span><span class="op">;</span></span>
-<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (<span class="kw">var</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> arr<span class="op">.</span><span class="at">length</span><span class="op">;</span> i<span class="op">++</span>) {</span>
-<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a>        <span class="kw">var</span> varName <span class="op">=</span> <span class="st">"choice"</span> <span class="op">+</span> (i <span class="op">+</span> <span class="dv">1</span>)<span class="op">;</span></span>
-<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a>        Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(varName<span class="op">,</span> arr[i])<span class="op">;</span></span>
-<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a>    Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(<span class="st">"next_q"</span><span class="op">,</span> data<span class="op">.</span><span class="at">next_q</span>)<span class="op">;</span></span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a>    Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(<span class="st">"item_num"</span><span class="op">,</span> data<span class="op">.</span><span class="at">item_num</span>)<span class="op">;</span></span>
+<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a>    <span class="kw">var</span> arr <span class="op">=</span> data<span class="op">.</span><span class="at">choices</span><span class="op">;</span></span>
+<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (<span class="kw">var</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> arr<span class="op">.</span><span class="at">length</span><span class="op">;</span> i<span class="op">++</span>) {</span>
+<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a>        <span class="kw">var</span> varName <span class="op">=</span> <span class="st">"choice"</span> <span class="op">+</span> (i <span class="op">+</span> <span class="dv">1</span>)<span class="op">;</span></span>
+<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a>        Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(varName<span class="op">,</span> arr[i])<span class="op">;</span></span>
+<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a>    that<span class="op">.</span><span class="fu">clickNextButton</span>()<span class="op">;</span>    </span>
 <span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a>  })</span>
 <span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a>  <span class="op">.</span><span class="fu">catch</span>(err <span class="kw">=&gt;</span> <span class="bu">console</span><span class="op">.</span><span class="fu">error</span>(<span class="st">"API error:"</span><span class="op">,</span> err))<span class="op">;</span></span>
 <span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a>    <span class="kw">this</span><span class="op">.</span><span class="fu">hideNextButton</span>()<span class="op">;</span></span>
 <span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a>    <span class="kw">var</span> that <span class="op">=</span> <span class="kw">this</span><span class="op">;</span></span>
-<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a>    (<span class="kw">function</span>(){that<span class="op">.</span><span class="fu">clickNextButton</span>()<span class="op">;</span>})<span class="op">.</span><span class="fu">delay</span>(<span class="dv">4</span>)<span class="op">;</span></span>
-<span id="cb2-34"><a href="#cb2-34" aria-hidden="true" tabindex="-1"></a>})<span class="op">;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a>})<span class="op">;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><img src="images2/n16.png" class="img-fluid"></p>
 <hr>
 </section>
@@ -613,7 +615,7 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>For TCAT, and for maximum-performance test in general you should consider to display the answer choices in a random order. When you make the item bank information file in Step 2, it is convenient to paste all the correct answers into column <code>Choice1</code> and make the <code>Scores</code> column the same for all the items (e.g.&nbsp;<code>1000</code> for dichotomous items).</p>
+<p>For TCAT, and for maximum-performance test in general you should consider to display the answer choices in a random order. When you make the item bank information file in Step 1, it is convenient to paste all the correct answers into column <code>Choice1</code> and make the <code>Scores</code> column the same for all the items (e.g.&nbsp;<code>1000</code> for dichotomous items).</p>
 </div>
 </div>
 <div class="callout callout-style-default callout-warning callout-titled">
@@ -626,7 +628,7 @@ Warning
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>For typical-performance test, like the PPSE example we demonstrate here, DO NOT display answers in random order. Please, continue to Step 3.5.</p>
+<p>For typical-performance test, like the PPSE example we demonstrate here, DO NOT display answers in random order. Please, continue to Step 3.6.</p>
 </div>
 </div>
 <ul>
@@ -677,20 +679,20 @@ Warning
 <span id="cb4-27"><a href="#cb4-27" aria-hidden="true" tabindex="-1"></a>        Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(<span class="st">"SE_Score_"</span> <span class="op">+</span> catName<span class="op">,</span> data[<span class="st">"SE_Score_"</span> <span class="op">+</span> catName])<span class="op">;</span></span>
 <span id="cb4-28"><a href="#cb4-28" aria-hidden="true" tabindex="-1"></a>    Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(<span class="st">"Score_"</span> <span class="op">+</span> catName<span class="op">,</span> data[<span class="st">"Score_"</span> <span class="op">+</span> catName])<span class="op">;</span> </span>
 <span id="cb4-29"><a href="#cb4-29" aria-hidden="true" tabindex="-1"></a>    Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(<span class="st">"pat"</span><span class="op">,</span> data<span class="op">.</span><span class="at">pat</span>)<span class="op">;</span></span>
-<span id="cb4-30"><a href="#cb4-30" aria-hidden="true" tabindex="-1"></a>    Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(<span class="st">"J"</span><span class="op">,</span> data<span class="op">.</span><span class="at">pat</span><span class="op">.</span><span class="at">length</span>)<span class="op">;</span></span>
-<span id="cb4-31"><a href="#cb4-31" aria-hidden="true" tabindex="-1"></a>    Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(<span class="st">"adm_items"</span><span class="op">,</span> data<span class="op">.</span><span class="at">iter</span>)<span class="op">;</span></span>
+<span id="cb4-30"><a href="#cb4-30" aria-hidden="true" tabindex="-1"></a>        Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(<span class="st">"Responses"</span><span class="op">,</span> <span class="bu">JSON</span><span class="op">.</span><span class="fu">stringify</span>(data<span class="op">.</span><span class="at">pat</span>))<span class="op">;</span></span>
+<span id="cb4-31"><a href="#cb4-31" aria-hidden="true" tabindex="-1"></a>    Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(<span class="st">"J"</span><span class="op">,</span> data<span class="op">.</span><span class="at">pat</span><span class="op">.</span><span class="at">length</span>)<span class="op">;</span></span>
 <span id="cb4-32"><a href="#cb4-32" aria-hidden="true" tabindex="-1"></a>    Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(<span class="st">"stop"</span><span class="op">,</span> data<span class="op">.</span><span class="at">stop</span>)<span class="op">;</span> <span class="co">//v0.2</span></span>
 <span id="cb4-33"><a href="#cb4-33" aria-hidden="true" tabindex="-1"></a>    <span class="kw">var</span> arr <span class="op">=</span> data<span class="op">.</span><span class="at">choices</span><span class="op">;</span></span>
 <span id="cb4-34"><a href="#cb4-34" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (<span class="kw">var</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> arr<span class="op">.</span><span class="at">length</span><span class="op">;</span> i<span class="op">++</span>) {</span>
 <span id="cb4-35"><a href="#cb4-35" aria-hidden="true" tabindex="-1"></a>        <span class="kw">var</span> varName <span class="op">=</span> <span class="st">"choice"</span> <span class="op">+</span> (i <span class="op">+</span> <span class="dv">1</span>)<span class="op">;</span></span>
 <span id="cb4-36"><a href="#cb4-36" aria-hidden="true" tabindex="-1"></a>        Qualtrics<span class="op">.</span><span class="at">SurveyEngine</span><span class="op">.</span><span class="fu">setEmbeddedData</span>(varName<span class="op">,</span> arr[i])<span class="op">;</span></span>
 <span id="cb4-37"><a href="#cb4-37" aria-hidden="true" tabindex="-1"></a>    }</span>
-<span id="cb4-38"><a href="#cb4-38" aria-hidden="true" tabindex="-1"></a>  })</span>
-<span id="cb4-39"><a href="#cb4-39" aria-hidden="true" tabindex="-1"></a>  <span class="op">.</span><span class="fu">catch</span>(err <span class="kw">=&gt;</span> <span class="bu">console</span><span class="op">.</span><span class="fu">error</span>(<span class="st">"API error:"</span><span class="op">,</span> err))<span class="op">;</span></span>
-<span id="cb4-40"><a href="#cb4-40" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-41"><a href="#cb4-41" aria-hidden="true" tabindex="-1"></a>    <span class="kw">this</span><span class="op">.</span><span class="fu">hideNextButton</span>()<span class="op">;</span></span>
-<span id="cb4-42"><a href="#cb4-42" aria-hidden="true" tabindex="-1"></a>    <span class="kw">var</span> that <span class="op">=</span> <span class="kw">this</span><span class="op">;</span></span>
-<span id="cb4-43"><a href="#cb4-43" aria-hidden="true" tabindex="-1"></a>    (<span class="kw">function</span>(){that<span class="op">.</span><span class="fu">clickNextButton</span>()<span class="op">;</span>})<span class="op">.</span><span class="fu">delay</span>(<span class="dv">1</span>)<span class="op">;</span></span>
+<span id="cb4-38"><a href="#cb4-38" aria-hidden="true" tabindex="-1"></a>    that<span class="op">.</span><span class="fu">clickNextButton</span>()<span class="op">;</span>    </span>
+<span id="cb4-39"><a href="#cb4-39" aria-hidden="true" tabindex="-1"></a>  })</span>
+<span id="cb4-40"><a href="#cb4-40" aria-hidden="true" tabindex="-1"></a>  <span class="op">.</span><span class="fu">catch</span>(err <span class="kw">=&gt;</span> <span class="bu">console</span><span class="op">.</span><span class="fu">error</span>(<span class="st">"API error:"</span><span class="op">,</span> err))<span class="op">;</span></span>
+<span id="cb4-41"><a href="#cb4-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-42"><a href="#cb4-42" aria-hidden="true" tabindex="-1"></a>    <span class="kw">this</span><span class="op">.</span><span class="fu">hideNextButton</span>()<span class="op">;</span></span>
+<span id="cb4-43"><a href="#cb4-43" aria-hidden="true" tabindex="-1"></a>    <span class="kw">var</span> that <span class="op">=</span> <span class="kw">this</span><span class="op">;</span></span>
 <span id="cb4-44"><a href="#cb4-44" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-45"><a href="#cb4-45" aria-hidden="true" tabindex="-1"></a>})<span class="op">;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="callout callout-style-default callout-warning callout-titled">
@@ -780,11 +782,14 @@ Important
 </div>
 </div>
 <p><img src="images2/nn2.png" class="img-fluid"></p>
-<p>Then move this block to the top of the survey flow: click <strong>Move</strong> and drag it into place.</p>
+<p>Insert a third embedded data field named ‘Responses’ as shown below.</p>
+</section>
+<section id="section" class="level2">
+<h2 class="anchored" data-anchor-id="section"><img src="images2/nn2_5.png" class="img-fluid"></h2>
+<p>Now move this block to the top of the survey flow: click <strong>Move</strong> and drag it into place.</p>
 <p><img src="images2/nn3.png" class="img-fluid"></p>
 <p>Lastly, click <strong>Apply</strong> in the bottom-right corner of the screen to apply this flow setup to the survey.</p>
 <hr>
-</section>
 <section id="step-3.8---publish-the-testsurvey" class="level3">
 <h3 class="anchored" data-anchor-id="step-3.8---publish-the-testsurvey">Step 3.8 - Publish the Test/Survey</h3>
 <ol type="1">
@@ -816,6 +821,7 @@ Note
 </div>
 
 
+</section>
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->

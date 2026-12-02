@@ -17,3 +17,9 @@ The two values then appear alongside the other answers, as in the example respon
 ![](images2/nn6.png){width="500"}
 
 ------------------------------------------------------------------------
+
+Researchers who are interested in exporting each respondent's response pattern can also select the column 'Responses'.
+
+![](images2/nn7.png){width="400"}
+
+![](images2/nn8.png){width="800"}
