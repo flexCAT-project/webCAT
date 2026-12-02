@@ -148,7 +148,6 @@ Qualtrics.SurveyEngine.addOnload(function() {
   .then(data => {
     console.log("API returned:", data); // Debug
     // Store the API result in Embedded Data
-    Qualtrics.SurveyEngine.setEmbeddedData("stop_crit", data.stop_crit);
     Qualtrics.SurveyEngine.setEmbeddedData("next_q", data.next_q);
     Qualtrics.SurveyEngine.setEmbeddedData("item_num", data.item_num);
     var arr = data.choices;
@@ -210,11 +209,11 @@ Qualtrics.SurveyEngine.addOnReady(function() {
 ------------------------------------------------------------------------
 
 ::: callout-tip
-For TCAT, and for maximum-performance test in general you should consider to display the answer choices in a random order. When you make the item bank information file in Step 2, it is convenient to paste all the correct answers into column `Choice1` and make the `Scores` column the same for all the items (e.g. `1000` for dichotomous items).
+For TCAT, and for maximum-performance test in general you should consider to display the answer choices in a random order. When you make the item bank information file in Step 1, it is convenient to paste all the correct answers into column `Choice1` and make the `Scores` column the same for all the items (e.g. `1000` for dichotomous items).
 :::
 
 ::: callout-warning
-For typical-performance test, like the PPSE example we demonstrate here, DO NOT display answers in random order. Please, continue to Step 3.5.
+For typical-performance test, like the PPSE example we demonstrate here, DO NOT display answers in random order. Please, continue to Step 3.6.
 :::
 
 -   Select the question in the 'Question' block.
@@ -268,9 +267,8 @@ Qualtrics.SurveyEngine.addOnload(function()
         Qualtrics.SurveyEngine.setEmbeddedData("SE_Score_" + catName, data["SE_Score_" + catName]);
     Qualtrics.SurveyEngine.setEmbeddedData("Score_" + catName, data["Score_" + catName]); 
     Qualtrics.SurveyEngine.setEmbeddedData("pat", data.pat);
-    	Qualtrics.SurveyEngine.setEmbeddedData("Responses", JSON.stringify(data.pat));
+        Qualtrics.SurveyEngine.setEmbeddedData("Responses", JSON.stringify(data.pat));
     Qualtrics.SurveyEngine.setEmbeddedData("J", data.pat.length);
-    Qualtrics.SurveyEngine.setEmbeddedData("adm_items", data.iter);
     Qualtrics.SurveyEngine.setEmbeddedData("stop", data.stop); //v0.2
     var arr = data.choices;
     for (var i = 0; i < arr.length; i++) {
@@ -400,7 +398,11 @@ Write the test name directly after the underscore, with no space, and match its 
 
 ![](images2/nn2.png)
 
-Then move this block to the top of the survey flow: click **Move** and drag it into place.
+Insert a third embedded data field named 'Responses' as shown below.
+
+## ![](images2/nn2_5.png)
+
+Now move this block to the top of the survey flow: click **Move** and drag it into place.
 
 ![](images2/nn3.png)
 

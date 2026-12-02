@@ -94,8 +94,8 @@ Third, the item parameterization must be specified (i.e., which parameters defin
       <div class="accordion-body">
         <p>
           The survey/test is generated using the <code>mirtCAT::mirtCAT()</code> function with the following inputs: 
-          <code>criteria = "MI"</code> or <code>criteria = "Drule"</code> for unidimensional and multidimensional tests respectively, 
-          <code>start_item = "MI"</code> for first item selection, and <code>method = "EAP"</code> for ability estimation.
+          <code>criteria = "MI"</code>  for unidimensional tests, 
+          <code>start_item = "MI"</code> for first item selection, and <code>method = "MAP"</code> for ability estimation.
           If you want to use different values <strong> only for these three arguments</strong>, please specify them as an R list below:
         </p>
         <input type="text" id="mirtcatextra" class="form-control mt-2" placeholder='e.g. list(criteria = "MEPV", method = "MAP")'>
