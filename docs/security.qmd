@@ -1,0 +1,81 @@
+---
+title: "Privacy and Security"
+---
+
+This page explains which data webCAT handles, where they are processed, and what is stored. In short: **webCAT does not store your respondents' answers or scores.** All study data stay in your own Qualtrics account.
+
+## How webCAT works
+
+webCAT has two parts:
+
+-   **This website**, a static site hosted on GitHub Pages. It contains the tutorial and the forms you use in Steps 0 to 2. It does not use cookies or analytics. As with any website, the hosting provider (GitHub) and the services that deliver fonts and icons may receive your IP address when a page loads.
+-   **The webCAT server**, which runs the adaptive testing engine (the R packages mirt and mirtCAT). Your Qualtrics survey communicates with it during the test to select the next item and to estimate the respondent's score.
+
+The server is hosted by **Hetzner Online GmbH** in a data center in **Falkenstein, Germany** (European Union). All communication with the server is encrypted with HTTPS.
+
+## Respondent data
+
+During a test, the respondent's answers are sent from Qualtrics to the webCAT server, which returns the next item and the current score estimate.
+
+-   Answers, response patterns and scores are **held in the server's working memory only for the duration of the test**. They are not written to disk.
+-   When the test ends, the session is **removed from memory**, and the final score, its standard error and the response pattern are returned to Qualtrics, where they are stored as embedded data in your survey.
+-   Sessions that are not completed (for example, when a respondent closes the browser) remain in working memory until the server is next restarted, and are then permanently deleted.
+-   webCAT never receives respondents' names, email addresses, IP addresses, or answers to non-CAT questions in your survey. It only receives the answers to the CAT items and the Qualtrics Response ID, which is used to keep each respondent's test session separate.
+
+**Your study data are therefore stored only in Qualtrics**, under your institution's agreement with Qualtrics. You remain responsible for those data, including consent, retention and deletion, as for any other Qualtrics survey.
+
+## Data stored on the server
+
+The server stores only what is needed to run your test:
+
+| What | Why | Linked to |
+|----|----|----|
+| Your access token and its creation date | To check that requests come from a registered user | Nothing else: tokens are random and contain no personal information |
+| Your item bank file (Step 1) | To administer the items | Your access token |
+| Your CAT configuration (Step 2) | To apply your settings | Your access token |
+
+These files are not public and are only accessible to the webCAT administrators.
+
+**Retention.** Access tokens, item banks and CAT configurations are deleted automatically **one year after the access token was created**. After that, the token no longer works, and any Qualtrics survey that uses it will stop running. If you need your token for longer, or would like your files deleted earlier, email us with your access token (see Contact below). Deleted files may remain in the server backups for up to seven days before they are removed there as well.
+
+## Server logs
+
+For security and troubleshooting, the server keeps a technical log of incoming requests. Each entry contains:
+
+-   the date and time of the request
+-   which part of the service was called (e.g., the start of a test)
+-   the first characters of the access token (the rest is masked)
+-   the test name
+-   the Qualtrics Response ID
+
+Logs do **not** contain IP addresses, answers, scores or any other content of the request. They are used only for troubleshooting, are not shared with anyone, and are deleted whenever the service is updated. Copies may also remain in the server backups for up to seven days (see below).
+
+## Backups
+
+The server is backed up automatically using Hetzner's backup service. Once a day, a copy of the server's disk is made, and the seven most recent copies are kept; when a new copy is made, the oldest one is deleted automatically. Backups therefore contain at most the last seven days, and are used only to restore the service after a failure. More information is available in [Hetzner's documentation on backups](https://docs.hetzner.com/cloud/servers/backups-snapshots/overview/).
+
+Because a backup is a full copy of the disk, it contains the stored files described above (access tokens, item banks and configurations) and the server logs. It does not contain respondents' answers or scores, since these are never written to disk.
+
+## Your access token
+
+-   Your access token works like a password: anyone who has it can upload item banks and change the configuration of your tests. **Keep it private** and do not share it publicly.
+-   The token appears in the JavaScript of your Qualtrics survey, so share edit access to your survey only with people you trust.
+-   The demonstration token `Tok1234` is read-only: it can only be used to run the TCAT and PPSE examples.
+-   If you think your token has been exposed, contact us and we will deactivate it.
+
+### Sending your token by email
+
+If you choose to receive your token by email, the message is sent through a Google (Gmail) account operated by the webCAT team. Your email address is not stored by webCAT, but a copy of the sent message, including your email address and token, is kept by Google as part of the normal operation of the email service.
+
+## Security measures
+
+-   All connections to the server are encrypted (HTTPS).
+-   Access to the server is restricted to the webCAT administrators and protected with key-based authentication.
+-   A firewall only allows the connections the service needs.
+-   The service runs in an isolated container. Settings submitted through this website are checked before use, and no user input is ever executed as code.
+
+## Contact
+
+For questions about security or privacy, to report a vulnerability, or to request deletion of your files, please email a.psychogyiopoulos \[at\] uva.nl.
+
+*Last updated: 2 December 2026*
