@@ -101,3 +101,8 @@ function sendEmail() {
   </a>
 </div>
 ```
+```{=html}
+<script data-goatcounter="https://webcat.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+```
+

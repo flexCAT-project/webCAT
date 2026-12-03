@@ -8,7 +8,7 @@ This page explains which data webCAT handles, where they are processed, and what
 
 webCAT has two parts:
 
--   **This website**, a static site hosted on GitHub Pages. It contains the tutorial and the forms you use in Steps 0 to 2. It does not use cookies or analytics. The source code of this website is publicly available on [GitHub](https://github.com/flexcat-project/webCAT).
+-   This website is a static site hosted on GitHub Pages. It contains the tutorial and the forms you use in Steps 0 to 2. The source code of this website is publicly available on [GitHub](https://github.com/flexcat-project/webCAT). It does not use cookies. To count visits, we use [GoatCounter](https://www.goatcounter.com), a privacy-friendly analytics service that does not use cookies, does not store IP addresses, and does not collect any personal data, so individual visitors cannot be identified ([more information](https://www.goatcounter.com/help/gdpr)).
 -   **The webCAT server**, which runs the adaptive testing engine (the R packages mirt and mirtCAT). Your Qualtrics survey communicates with it during the test to select the next item and to estimate the respondent's score.
 
 The server is hosted by **Hetzner Online GmbH** in a data center in **Falkenstein, Germany** (European Union). All communication with the server is encrypted with HTTPS.
